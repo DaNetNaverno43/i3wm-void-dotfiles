@@ -42,5 +42,18 @@ fi
 cp -r fastfetch "$HOME/.config/"
 echo "[+] Fastfetch installed."
 
+# --- 5. PICOM ---
+if [ -d "$HOME/.config/picom" ]; then
+    echo "[!] Moving old Picom config to backup..."
+    mv "$HOME/.config/picom" "BACKUP_DIR"
+fir
+cp -r picom "$HOME/.config/"
+echo "[+] Picom installed."
+
+# --- Font ---
+echo "[!] Installing font..."
+cp font/* ~/.local/share/fonts/
+echo "[+] Font installed."
+
 echo "[*] Installation completed successfully."
 echo "[*] Please restart i3wm (Mod+Shift+R) to apply changes."
