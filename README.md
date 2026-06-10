@@ -16,6 +16,8 @@ Minimalist and lightweight configuration files for Void Linux using i3wm.
 ├── polybar/      # Polybar configuration
 ├── alacritty/    # Alacritty terminal configuration
 ├── fastfetch/    # Fastfetch config and custom ASCII art
+├── picom/        # Picom config
+├── font/         # My font (Caskaydia Mono)
 ├── install.sh    # Installation script
 └── LICENSE       # Apache 2.0 License
 ```
